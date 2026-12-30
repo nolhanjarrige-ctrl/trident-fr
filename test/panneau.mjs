@@ -51,6 +51,15 @@ try {
     assert.equal(await ligne('Style').locator('select').inputValue(), 'default');
     assert.equal(await ligne('Chevauchement du seuil').count(), 0);
   });
+  await test('les menus restent lisibles sur petit écran', async () => {
+    for (const largeur of [360, 412, 884]) {
+      await p.setViewportSize({ width: largeur, height: 1260 }); await p.waitForTimeout(200);
+      const b = await ligne('Style').locator('select').boundingBox();
+      assert.ok(b.width >= 130, `menu de ${Math.round(b.width)} px en largeur ${largeur}`);
+      if (process.env.CAPTURE) await p.locator('.tfr').screenshot({ path: `.test/menus-${largeur}.png` });
+    }
+    await p.setViewportSize({ width: 412, height: 900 });
+  });
   await test('virgule acceptée, texte refusé', async () => {
     assert.equal((await regler('outer_wall_speed', '45,5')).valeur, '45.5');
     assert.match((await regler('outer_wall_speed', 'abc')).erreur, /refusée/);
