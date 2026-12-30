@@ -17,7 +17,7 @@
     return s;
   };
   const t = (raw) => {
-    if (!raw || !/[A-Za-z]{2}|[”’]/.test(raw)) return raw;
+    if (!raw || !/[A-Za-z]{2}|[”’]|e\.g\./.test(raw)) return raw;
     if (cache.has(raw)) return cache.get(raw);
     const lead = /^\s*/.exec(raw)[0];
     const trail = lead.length === raw.length ? '' : /\s*$/.exec(raw)[0];
@@ -54,7 +54,7 @@
 
   /* 2. Textes affichés. */
   const SKIP = '.tfr,script,style,textarea,code,pre,[contenteditable]';
-  const ATTRS = ['title', 'placeholder', 'aria-label', 'alt'];
+  const ATTRS = ['title', 'placeholder', 'aria-label', 'alt', 'label'];
   const done = new WeakMap();
   const text = (n) => {
     const v = n.nodeValue;
@@ -81,7 +81,7 @@
     if (root.nodeType === 3) return text(root);
     if (root.nodeType !== 1) return;
     attrs(root);
-    for (const e of root.querySelectorAll('[title],[placeholder],[aria-label],[alt]')) attrs(e);
+    for (const e of root.querySelectorAll('[title],[placeholder],[aria-label],[alt],optgroup[label]')) attrs(e);
     const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
     const list = [];
     while (w.nextNode()) list.push(w.currentNode);

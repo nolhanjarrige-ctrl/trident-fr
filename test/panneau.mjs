@@ -38,6 +38,12 @@ try {
     const t = (await p.locator('.tfr-tabs button').allTextContents()).map((x) => x.replace(/\d+$/, ''));
     assert.deepEqual(t, ['Qualité', 'Résistance', 'Vitesse', 'Supports', 'Multi-matériaux', 'Autres', 'Filament', 'Imprimante', 'Divers', 'Modifiés']);
   });
+  await test('titres des listes et exemples traduits', async () => {
+    const anglais = await p.evaluate(() => [...[...document.querySelectorAll('optgroup')].map((g) => g.label), ...[...document.querySelectorAll('[placeholder]')].map((e) => e.placeholder)].filter((t) => /^(My materials|Built in|e\.g\.)/.test(t)));
+    assert.deepEqual(anglais, []);
+    // Vérifie aussi un groupe ajouté après coup
+    assert.equal(await p.evaluate(async () => { const g = document.createElement('optgroup'); g.label = 'My materials'; const s = document.createElement('select'); s.append(g); document.querySelector('main').append(s); await new Promise((r) => setTimeout(r, 50)); const l = g.label; s.remove(); return l; }), 'Mes matériaux');
+  });
   await test('support normal : styles et lignes', async () => {
     await onglet('Supports');
     await ligne('Activer les supports').locator('input').click(); await p.waitForTimeout(400);
