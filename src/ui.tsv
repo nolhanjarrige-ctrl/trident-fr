@@ -1,0 +1,767 @@
+Holecraft: upload models only	Holecraft : envoi de modèles seulement
+Holecraft resin tools: upload models, hollow them, place supports	Outils résine Holecraft : envoyer des modèles, les évider, placer les supports
+Full access: every API	Accès complet : toute l'API
+Uploads models only	Envoi de modèles seulement
+Uploads models, hollows them and places supports	Envoi, évidage et placement des supports
+Full access	Accès complet
+Access: uploads models only. It cannot read, slice or delete anything.	Accès : envoi de modèles seulement. Elle ne peut rien lire, trancher ou supprimer.
+Access: uploads models, hollows them, places supports on them and lists the resin printers. It cannot slice or delete anything.	Accès : envoie des modèles, les évide, y place des supports et liste les imprimantes résine. Elle ne peut rien trancher ou supprimer.
+Access: every API except making keys. Keep it as private as a password.	Accès : toute l'API sauf la création de clés. À garder aussi secrète qu'un mot de passe.
+made {}	créée {}
+never used	jamais utilisée
+last used today	utilisée aujourd'hui
+last used {}	dernière utilisation {}
+Unspecified	Non précisé
+Hardened steel	Acier trempé
+Stainless steel	Acier inoxydable
+Tungsten carbide	Carbure de tungstène
+Brass	Laiton
+Black	Noir
+White	Blanc
+Gray	Gris
+Red	Rouge
+Yellow	Jaune
+Green	Vert
+Teal	Turquoise
+Blue	Bleu
+Purple	Violet
+Pink	Rose
+Brown	Marron
+My profiles	Mes profils
+Textured PEI Plate	Plateau PEI texturé
+Cool Plate	Plateau froid
+Engineering Plate	Plateau Engineering
+High Temp Plate	Plateau haute température
+Textured Cool Plate	Plateau froid texturé
+Supertack Plate	Plateau Supertack
+true	Oui
+false	Non
+Advanced settings (	Réglages avancés (
+available)	disponibles)
+Search settings by name, e.g. “skirt”, “support”, “temperature”…	Chercher un réglage, ex. « jupe », « support », « température »…
+Remove {}	Retirer {}
+Search	Réglages à chercher :
+settings	
+printer	imprimante
+material	matériau
+Nothing matches. The Basics tab already covers the common settings.	Aucun résultat. L'onglet Essentiel contient déjà les réglages courants.
+Add	Ajouter
+Changed for this	Modifiés pour ce profil :
+Nothing yet. Search above to add a setting.	Rien pour l'instant. Cherche ci-dessus pour ajouter un réglage.
+inherited: {} ·	hérité : {} ·
+Remove	Retirer
+Removing a setting puts back the value the	Retirer un réglage remet la valeur héritée (profil :
+inherits.	).
+API keys	Clés API
+API keys…	Clés API…
+A key lets another program use this Trident without logging in. It is shown once, when you make it.	Une clé permet à un autre programme d'utiliser ce Trident sans se connecter. Elle n'est affichée qu'une fois, à sa création.
+Really revoke?	Vraiment révoquer ?
+Revoke	Révoquer
+Name	Nom
+Access	Accès
+Making…	Création…
+Make key	Créer la clé
+Back	Retour
+API key made:	Clé API créée :
+Copy it now.	Copie-la maintenant.
+It will not be shown again. Paste it into Holecraft (Export, Send to Trident).	Elle ne sera plus affichée. Colle-la dans Holecraft (Export, Send to Trident).
+The new API key	La nouvelle clé API
+Copied	Copié
+Copy	Copier
+Done	Terminé
+Your browser would not copy it: select the key above and press Ctrl+C.	Le navigateur a refusé la copie : sélectionne la clé ci-dessus et fais Ctrl+C.
+● online	● en ligne
+○ offline	○ hors ligne
+Sign in with Bambu	Se connecter avec Bambu
+Open Bambu's sign-in page	Ouvrir la page de connexion Bambu
+When you are signed in, that tab ends on a page that cannot load. Copy its address and paste it here.	Une fois connecté, cet onglet finit sur une page qui ne se charge pas. Copie son adresse et colle-la ici.
+Paste the address here	Colle l'adresse ici
+IP address of {}	Adresse IP de {}
+IP address	Adresse IP
+Trident has no profile for this model	Trident n'a pas de profil pour ce modèle
+✓ Added:	✓ Ajouté :
+. They are in your saved printers now.	. Elles sont maintenant dans tes imprimantes enregistrées.
+Skipped one:	Une ignorée :
+Could not find	Introuvable :
+on {}	sur {}
+(Trident was not opened from an address on your own network)	(Trident n'a pas été ouvert depuis une adresse de ton réseau)
+. Type the address if you know it, or search another network:	. Saisis l'adresse si tu la connais, ou cherche sur un autre réseau :
+Network to search	Réseau à explorer
+Searching…	Recherche…
+Signed in as	Connecté en tant que
+Adding…	Ajout…
+Add {} printer{}	Ajouter {} imprimante{}
+Add from Bambu account (experimental)	Ajouter depuis un compte Bambu (expérimental)
+Copies	Copies
+Fewer copies	Moins de copies
+Number of copies	Nombre de copies
+More copies	Plus de copies
+The slicer arranges the copies on the plate.	Le trancheur dispose les copies sur le plateau.
+Gap between copies	Écart entre les copies
+Lined up along the belt, first printed on the left · about	Alignées le long du tapis, première imprimée à gauche · environ
+Export profiles	Exporter des profils
+Close ✕	Fermer ✕
+Your own printers, materials and process settings, as a file desktop OrcaSlicer opens (	Tes imprimantes, matériaux et réglages de tranchage, dans un fichier qu'OrcaSlicer sur PC peut ouvrir (
+or	ou
+). Settings you inherit are not copied, so the printer or material they come from has to exist where you import.	). Les réglages hérités ne sont pas copiés : l'imprimante ou le matériau d'origine doit exister là où tu importes.
+Loading…	Chargement…
+You have no profiles of your own yet. Make a printer or a material, or import some.	Tu n'as pas encore de profils. Crée une imprimante ou un matériau, ou importes-en.
+· based on {}	· basé sur {}
+Cancel	Annuler
+Preparing…	Préparation…
+Download	Télécharger
+The model could not be shown	Impossible d'afficher le modèle
+This file can't be shown here ({}).	Ce fichier ne peut pas être affiché ici ({}).
+Loading the model…	Chargement du modèle…
+The model can't rest on this face: part of it sticks out past it. Choose another.	Le modèle ne peut pas reposer sur cette face : une partie dépasse. Choisis-en une autre.
+Face selected · {} mm². Press the button to put it on the plate.	Face choisie · {} mm². Appuie sur le bouton pour la poser sur le plateau.
+{} mm² · click to select this face	{} mm² · clique pour choisir cette face
+Drag to turn the model, then click the face that should sit on the plate.	Fais glisser pour tourner le modèle, puis clique sur la face à poser sur le plateau.
+Pick a face	Choisir une face
+Clear selection	Effacer la sélection
+Put this face on the plate	Poser cette face sur le plateau
+from printer	depuis l'imprimante
+Material	Matériau
+Search {}…	Chercher {}…
+My materials	Mes matériaux
+Built in	Intégrés
++ New material from “	+ Nouveau matériau à partir de « 
+”…	 »…
+Edit	Modifier
+Delete this material?	Supprimer ce matériau ?
+Yes, delete	Oui, supprimer
+Keep	Garder
+Delete	Supprimer
+No extrusion moves found in this G-code	Aucun mouvement d'extrusion dans ce G-code
+Failed to load G-code preview	Impossible de charger l'aperçu du G-code
+Loading G-code…	Chargement du G-code…
+Couldn’t load a preview for this file.	Impossible de charger un aperçu de ce fichier.
+Solid	Volume
+Lines	Lignes
+g filament	g de filament
+touching the belt	contre le tapis
+Layer	Couche
+Download G-code	Télécharger le G-code
+Back to 3D view	Retour à la vue 3D
+Slicing…	Tranchage…
+Slice	Trancher
+Nothing changed since the last slice.	Rien n'a changé depuis le dernier tranchage.
+View G-code	Voir le G-code
+Slicing failed	Échec du tranchage
+Job history (	Historique (
+Preview	Aperçu
+succeeded	réussi
+failed	échec
+running	en cours
+queued	en attente
+pending	en attente
+Read “	Lu : « 
+. Filled in below:	. Rempli ci-dessous :
+. Look over everything marked	. Relis tout ce qui est marqué
+check	à vérifier
+before you save.	avant d'enregistrer.
+Worth checking	À vérifier
+Where each value was read	Origine de chaque valeur
+Read it from a Klipper printer	Lire depuis une imprimante Klipper
+If the printer runs Klipper, Trident can read its own config and fill this form in. Nothing on the printer is changed, and nothing is saved until you press Save printer.	Si l'imprimante tourne sous Klipper, Trident peut lire sa config et remplir ce formulaire. Rien n'est modifié sur l'imprimante, et rien n'est enregistré avant « Enregistrer l'imprimante ».
+Printer address	Adresse de l'imprimante
+API key	Clé API
+(only if Moonraker asks for one)	(seulement si Moonraker en demande une)
+Reading…	Lecture…
+Read again	Relire
+Read printer’s settings	Lire les réglages de l'imprimante
+Trident logo	Logo Trident
+Sign in	Se connecter
+Username	Nom d'utilisateur
+Password	Mot de passe
+Signing in…	Connexion…
+Failed to load printer/settings catalog:	Impossible de charger le catalogue d'imprimantes et de réglages :
+Line the objects up along the belt?	Aligner les objets le long du tapis ?
+These objects don’t fit side by side when the slicer arranges them on the belt bed. Slice them lined up along the belt instead?	Ces objets ne tiennent pas côte à côte sur le tapis. Les trancher alignés le long du tapis ?
+Line them up and slice	Aligner et trancher
+Printer, material & settings	Imprimante, matériau et réglages
+Printer settings	Profil d'imprimante
+Failed to delete the imported printer: {}	Impossible de supprimer l'imprimante importée : {}
+Nozzle diameter (mm)	Diamètre de buse (mm)
+Nozzle type	Type de buse
+Slot {} material	Matériau de l'emplacement {}
+Slot {} color	Couleur de l'emplacement {}
+Slot {} nozzle diameter (mm)	Diamètre de buse de l'emplacement {} (mm)
+Slot {} nozzle type	Type de buse de l'emplacement {}
+Remove slot {}	Retirer l'emplacement {}
+✕ Remove slot	✕ Retirer l'emplacement
++ Add material slot	+ Ajouter un emplacement matériau
+material profile	profil de matériau
+Settings	Réglages
+settings profile	profil de réglages
+Auto-fixed a non-manifold file.	Fichier non manifold réparé automatiquement.
+Dismiss	Fermer
+This model (	Ce modèle (
+mm) is larger than	mm) est plus grand que le volume de
+’s build volume (	 (
+mm). Scale it down to	mm). Le réduire à
+% to fit?	 % pour qu'il tienne ?
+Scaling…	Mise à l'échelle…
+Scale to fit	Adapter au volume
+Other	Autre
+Nozzle	Buse
+First layer	Première couche
+Lowest	Minimum
+Highest	Maximum
+Flow ratio	Débit (ratio)
+Max speed (mm³/s)	Débit max (mm³/s)
+Density (g/cm³)	Densité (g/cm³)
+Diameter (mm)	Diamètre (mm)
+Fan min %	Ventilateur min %
+Fan max %	Ventilateur max %
+Plate	Plateau
+{} must be a number	{} doit être un nombre
+Give the material a name	Donne un nom au matériau
+Nozzle temperature	Température de buse
+First layer temperature	Température de première couche
+Lowest temperature	Température minimum
+Highest temperature	Température maximum
+Max speed	Vitesse max
+Density	Densité
+Diameter	Diamètre
+Fan min	Ventilateur min
+Fan max	Ventilateur max
+{} bed temperature	Température du plateau ({})
+Only {} printers: {}	Seulement {} imprimantes : {}
+Only this printer ({})	Seulement cette imprimante ({})
+Only {}	Seulement {}
+Only the selected printer	Seulement l'imprimante choisie
+New material	Nouveau matériau
+Edit material	Modifier le matériau
+Basics	Essentiel
+Advanced{}	Avancé{}
+cost, cooling, pressure, retraction …	coût, refroidissement, pression, rétraction…
+A copy of	Une copie de
+with the settings below changed. Everything else is inherited from it. It is saved under	avec les réglages ci-dessous modifiés. Tout le reste en est hérité. Enregistré dans
+Based on the same material as before; settings not shown here stay as they are.	Basé sur le même matériau qu'avant ; les réglages non affichés ici ne changent pas.
+Available for	Disponible pour
+Every printer	Toutes les imprimantes
+Brand	Marque
+Temperatures (°C)	Températures (°C)
+Bed temperature by plate (°C)	Température du lit par plateau (°C)
+0 means this plate isn’t offered for this material.	0 = ce plateau n'est pas proposé pour ce matériau.
+Flow and cooling	Débit et refroidissement
+Saving…	Enregistrement…
+Save material	Enregistrer le matériau
+Slot {} · {}	Emplacement {} · {}
+{} share	Part de {}
+Pick at least two filaments to see the colour.	Choisis au moins deux filaments pour voir la couleur.
+Estimated colour. Real prints vary with the filaments and the layer height.	Couleur estimée. Le résultat dépend des filaments et de la hauteur de couche.
+Edit mix	Modifier le mélange
+New mix	Nouveau mélange
+Made of (pick 2 or 3 of your loaded filaments)	Composé de (choisis 2 ou 3 filaments chargés)
+Save mix	Enregistrer le mélange
+Add mix	Ajouter le mélange
+How the layers alternate	Alternance des couches
+Could not look for mixes: {}	Recherche de mélanges impossible : {}
+Or start from the colour you want	Ou pars de la couleur voulue
+Wanted colour	Couleur voulue
+Find mixes	Trouver des mélanges
+{} (difference {})	{} (écart {})
+Blend inside every layer	Mélanger dans chaque couche
+Every layer is split into thin passes, one per filament: a smoother blend, more tool changes, a slower print.	Chaque couche est divisée en passes fines, une par filament : mélange plus doux, plus de changements d'outil, impression plus lente.
+Whole layers alternate by the ratio: faster, with the colours showing as fine stripes.	Les couches entières alternent selon le ratio : plus rapide, mais les couleurs forment de fines rayures.
+Mixed colours{}	Couleurs mélangées{}
+Print a colour your loaded filaments can't make alone: two or three of them alternate in thin layers and read as one colour. A mix then shows up as an extra slot you can give to a part of the model. Changing the number of filament slots clears your mixes.	Imprime une couleur que tes filaments ne donnent pas seuls : deux ou trois alternent en couches fines et l'œil n'en voit qu'une. Le mélange apparaît comme un emplacement en plus, à affecter à une partie du modèle. Changer le nombre d'emplacements efface tes mélanges.
+Add a second material slot to mix colours.	Ajoute un second emplacement matériau pour mélanger des couleurs.
+Slot {} · mix	Emplacement {} · mélange
+Remove mix {}	Retirer le mélange {}
+✕ Remove	✕ Retirer
++ Add a mixed colour	+ Ajouter une couleur mélangée
+mesh not watertight	maillage non étanche
+Copy as a custom printer…	Copier en imprimante perso…
+My printer is not listed…	Mon imprimante n'est pas dans la liste…
+Edit my printer…	Modifier mon imprimante…
+Delete my printer	Supprimer mon imprimante
+Based on	Basé sur
+based on	basé sur
+None: start from scratch	Rien : partir de zéro
+Its resin settings, mirroring and delays are used. Resins publish their settings per printer model.	Ses réglages résine, son effet miroir et ses délais sont repris. Les résines publient leurs réglages par modèle d'imprimante.
+Most resins publish settings only for the printers they name, so without a printer to be based on only resins of your own, and those for any printer, can be used.	La plupart des résines ne publient des réglages que pour certaines imprimantes : sans imprimante de base, seules tes résines et celles « toutes imprimantes » sont utilisables.
+Your printer	Ton imprimante
+Screen width	Largeur de l'écran
+Screen height	Hauteur de l'écran
+Pixels across	Pixels en largeur
+Pixels down	Pixels en hauteur
+Build height	Hauteur d'impression
+File format	Format de fichier
+Writes .{}.	Produit du .{}.
+Use the format your printer's own slicer exports.	Prends le format exporté par le trancheur d'origine de ton imprimante.
+Mirror the image left to right	Miroir gauche-droite
+Mirror the image top to bottom	Miroir haut-bas
+The pixels are rectangular (very few screens)	Pixels rectangulaires (très peu d'écrans)
+Pixel size	Taille de pixel
+Save printer	Enregistrer l'imprimante
+Name of your resin	Nom de ta résine
+Save resin	Enregistrer la résine
+Make my own resin based on this config…	Créer ma résine à partir de cette config…
+Delete my resin	Supprimer ma résine
+This file uses multiple colors -- assign each to a nozzle	Ce fichier a plusieurs couleurs : affecte chacune à un emplacement
+Which nozzle should print this?	Quel emplacement doit imprimer ça ?
+Unknown color	Couleur inconnue
+Color	Couleur
+Choose a nozzle…	Choisir un emplacement…
+Slot {} (mix: {})	Emplacement {} (mélange : {})
+Slot {} ({}){}	Emplacement {} ({}){}
+Objects to print	Objets à imprimer
+Objects	Objets
+All	Tous
+Line objects up along the belt	Aligner les objets le long du tapis
+This file has several plates	Ce fichier a plusieurs plateaux
+Line up plates	Aligner les plateaux
+Each plate is one block, keeping its objects' arrangement; the plates follow one another.	Chaque plateau reste un bloc, avec sa disposition ; les plateaux se suivent.
+Line up all objects	Aligner tous les objets
+Every object goes in one single row, one after another.	Tous les objets sur une seule rangée, l'un après l'autre.
+Gap between	Écart entre
+of	sur
+Select none	Tout désélectionner
+Select all	Tout sélectionner
+Print order, first on the left	Ordre d'impression, premier à gauche
+belt travels → · about	sens du tapis → · environ
+{}, position {} of {}. Drag, or use the arrow keys, to change the print order.	{}, position {} sur {}. Fais glisser, ou utilise les flèches, pour changer l'ordre.
+Each plate goes along the belt as one block, one after the other,	Chaque plateau suit le tapis en un bloc, l'un après l'autre, à
+mm apart. The first one prints first.	mm d'écart. Le premier s'imprime d'abord.
+Plate {}	Plateau {}
+object	objet
+mm along the belt	mm le long du tapis
+Print earlier	Imprimer plus tôt
+Print later	Imprimer plus tard
+Objects (	Objets (
+selected)	sélectionnés)
+Nothing selected to print	Rien de sélectionné à imprimer
+Every object on the chosen plate is left out	Tous les objets du plateau choisi sont exclus
+This file has multiple plates -- pick one to slice	Ce fichier a plusieurs plateaux : choisis celui à trancher
+({} object{})	({} objet{})
+Plate {} ({} object{})	Plateau {} ({} objet{})
+Reset	Réinitialiser
+Centre at {}, {} mm	Centre à {}, {} mm
+Rotate and move…	Tourner et déplacer…
+Plate {}: {} object{}	Plateau {} : {} objet{}
+Camera: {}	Caméra : {}
+The camera is not answering	La caméra ne répond pas
+Waiting for the camera…	En attente de la caméra…
+Camera	Caméra
+Camera:	Caméra :
+Cancel the print on {}?	Annuler l'impression sur {} ?
+Cancel the print on	Annuler l'impression sur
+is	en est à
+under way	un stade inconnu
+done. Cancelling stops it for good: it cannot be resumed.	d'avancement. L'annulation est définitive : l'impression ne pourra pas reprendre.
+Keep printing	Continuer l'impression
+Cancel the print	Annuler l'impression
+Resume	Reprendre
+Cancel print…	Annuler l'impression…
+Asking the printer…	Interrogation de l'imprimante…
+{}: edit the printer to add them.	{} : modifie l'imprimante pour les ajouter.
+{}. It may be off; trying again every few seconds.	{}. Elle est peut-être éteinte ; nouvel essai toutes les quelques secondes.
+Monitor only: this printer is not in Developer Mode, so it can be watched but not controlled from here.	Surveillance seule : cette imprimante n'est pas en mode développeur, elle ne peut pas être commandée d'ici.
+Custom	Personnalisé
+Width	Largeur
+Maximum height	Hauteur maximale
+Origin X offset	Décalage X de l'origine
+Origin Y offset	Décalage Y de l'origine
+Nozzle diameter	Diamètre de buse
+Maximum speed	Vitesse maximale
+Maximum acceleration	Accélération maximale
+Retraction length	Longueur de rétraction
+Retraction speed	Vitesse de rétraction
+Z hop	Saut en Z
+Belt angle	Angle du tapis
+Belt length	Longueur du tapis
+Depth	Profondeur
+{} mm wide, no length limit	{} mm de large, sans limite de longueur
+The bed to scale: {}	Le plateau à l'échelle : {}
+Build plate	Plateau
+Shape	Forme
+Rectangle	Rectangle
+Circle	Cercle
+Max height (Z, mm)	Hauteur max (Z, mm)
+Width (X, mm)	Largeur (X, mm)
+Depth (Y, mm)	Profondeur (Y, mm)
+Origin X offset (mm)	Décalage X de l'origine (mm)
+Origin Y offset (mm)	Décalage Y de l'origine (mm)
+The origin is at the centre of the bed	L'origine est au centre du plateau
+This is a belt (conveyor) printer	C'est une imprimante à tapis (convoyeur)
+Belt angle (°)	Angle du tapis (°)
+Endless belt	Tapis sans fin
+No length limit when slicing: long rows, many copies and big groups of models all fit. The plate is drawn	Pas de limite de longueur au tranchage : longues rangées, nombreuses copies et grands groupes tiennent. Le plateau est dessiné sur
+mm long.	mm de long.
+Belt length (Y, mm)	Longueur du tapis (Y, mm)
+When it is picked	Quand elle est choisie
+Default process	Réglages par défaut
+Default material	Matériau par défaut
+Start from (optional)	Partir de (facultatif)
+(selected printer)	(imprimante choisie)
+Nothing: start from generic defaults	Rien : partir des valeurs génériques
+Generic starting points	Bases génériques
+My printers	Mes imprimantes
+Nothing in particular	Rien de particulier
+Starts from	Part de
+; anything you leave alone is inherited from it. Saved under	; ce que tu ne touches pas en est hérité. Enregistré dans
+Settings not shown here, and any you added under Advanced, stay as they are.	Les réglages non affichés ici, et ceux ajoutés dans Avancé, ne changent pas.
+Give the printer a name	Donne un nom à l'imprimante
+New printer	Nouvelle imprimante
+Edit printer	Modifier le profil d'imprimante
+the slicer’s generic printer	l'imprimante générique du trancheur
+Nozzle and firmware	Buse et firmware
+Nozzle (mm)	Buse (mm)
+Unchanged	Inchangé
+Undefined	Non défini
+G-code flavour	Type de G-code
+Auxiliary fan	Ventilateur auxiliaire
+Start and end G-code	G-code de début et de fin
+Start G-code	G-code de début
+End G-code	G-code de fin
+Words in [square brackets] are filled in when slicing (temperatures, bed size and so on).	Les mots entre [crochets] sont remplis au tranchage (températures, taille du plateau, etc.).
+Motion and retraction	Mouvement et rétraction
+Max speed (mm/s)	Vitesse max (mm/s)
+Max acceleration (mm/s²)	Accélération max (mm/s²)
+Retraction (mm)	Rétraction (mm)
+Retraction speed (mm/s)	Vitesse de rétraction (mm/s)
+Z hop (mm)	Saut en Z (mm)
+Anything else: the	Pour le reste : l'onglet
+Advanced	Avancé
+tab.	.
+retract, pause, exclude …	retract, pause, exclude…
+Import profiles…	Importer des profils…
+Export…	Exporter…
+Printer vendor	Marque de l'imprimante
+Select a vendor…	Choisir une marque…
+Printer (nozzle size shown in name)	Imprimante (taille de buse dans le nom)
+Select a printer…	Choisir une imprimante…
+Pick a vendor first	Choisis d'abord une marque
++ New printer from “	+ Nouvelle imprimante à partir de « 
++ New printer…	+ Nouvelle imprimante…
+Process profile (auto-selected from printer default)	Profil de tranchage (choisi selon l'imprimante)
+Your printers	Tes imprimantes
+No saved printer has a Klipper (Moonraker) address or a Bambu (LAN mode) connection yet. Save a printer with its connection (under Printer settings, Manage saved printers) and it appears here.	Aucune imprimante enregistrée n'a encore d'adresse Klipper (Moonraker) ou de connexion Bambu (mode LAN). Enregistre une imprimante avec sa connexion (sous « Imprimante enregistrée ») et elle apparaîtra ici.
+Only printers saved with a Klipper (Moonraker) or Bambu (LAN mode) connection are shown. Cancelling asks first. Pause, resume and cancel are all this page can do to a printer.	Seules les imprimantes enregistrées avec une connexion Klipper (Moonraker) ou Bambu (mode LAN) sont affichées. L'annulation demande confirmation. Cette page ne peut que mettre en pause, reprendre ou annuler.
+Printers	Imprimantes
+Printer	Imprimante
+Process	Tranchage
+Materials	Matériaux
+Process profiles	Profils de tranchage
+Import profiles	Importer des profils
+Choose printer, material or process profiles exported from OrcaSlicer:	Choisis des profils d'imprimante, de matériau ou de tranchage exportés d'OrcaSlicer : fichiers
+files or	ou lots
+bundles. They appear under the vendor	. Ils apparaissent sous la marque
+and are only visible to you.	et ne sont visibles que par toi.
+Importing…	Import…
+Choose files…	Choisir des fichiers…
+imported	importé
+1 profile was	1 profil est
+{} profiles were	{} profils sont
+already imported and not replaced:	déjà importé(s) et non remplacé(s) :
+Overwrite	Remplacer
+skipped	ignoré
+Your imported profiles	Tes profils importés
+Nothing imported yet.	Rien d'importé pour l'instant.
+Nearest	La plus proche
+Aligned	Alignée
+Aligned (back)	Alignée (arrière)
+Rear	Arrière
+Random	Aléatoire
+Mouse ears	Oreilles de souris
+Painted	Peinte
+Outer only	Extérieur seulement
+Inner only	Intérieur seulement
+Outer and inner	Extérieur et intérieur
+None	Aucun
+Leading edge only	Bord d'attaque seulement
+Layer height (mm)	Hauteur de couche (mm)
+Infill density:	Densité de remplissage :
+Wall loops	Nombre de parois
+Infill pattern	Motif de remplissage
+Seam position	Position de la couture
+Profile default	Valeur du profil
+Brim type	Type de bordure
+Enable support	Activer les supports
+Support type	Type de support
+Support on build plate only	Supports sur le plateau seulement
+Enable prime/wipe tower	Activer la tour de purge
+Raw status	État brut
+for {}	pour {}
+for any printer	pour toutes les imprimantes
+Imported {} resin{}{}.{}	{} résine{} importée(s){}.{}
+Import a resin file…	Importer un fichier résine…
+Layer {} as the printer will expose it	Couche {} telle que l'imprimante l'exposera
+Back to model	Retour au modèle
+Resin	Résine
+Select a vendor	Choisir une marque
+Select a printer	Choisir une imprimante
+(.{} not supported yet)	(.{} pas encore pris en charge)
+Screen	Écran
+px over	px sur
+({} mm per pixel)	({} mm par pixel)
+Writes	Produit du
+for the	pour la
+, which the slicer cannot write yet	, que le trancheur ne sait pas encore écrire
+Resin vendor	Marque de résine
+Select a resin	Choisir une résine
+Also show resins with no settings for this printer	Afficher aussi les résines sans réglages pour cette imprimante
+Use the {} support {} placed in Holecraft	Utiliser les {} supports ({}) placés dans Holecraft
+no supports	sans supports
+{} supports	{} supports
+, hollow {} mm	, évidé {} mm
+Settings (	Réglages (
+Layer height	Hauteur de couche
+Supports	Supports
+Touchpoint size	Taille du point de contact
+Pad	Socle
+Hollow the model, wall thickness	Évider le modèle, épaisseur de paroi
+Wall thickness	Épaisseur de paroi
+Fill closed cavities	Remplir les cavités fermées
+Fills cavities no resin can flow into, which suck on the film as a layer peels (cupping). Cavities under 25 mm² stay. Not used while hollowing.	Remplit les cavités où la résine ne peut pas entrer et qui font ventouse sur le film (cupping). Celles de moins de 25 mm² restent. Sans effet pendant l'évidage.
+Exposure and lift come from the resin; change them above for this slice only.	L'exposition et la levée viennent de la résine ; modifie-les ci-dessus pour ce tranchage seulement.
+Sliced	Tranché
+for	pour
+Layers	Couches
+Print time	Temps d'impression
+Support points	Points de support
+Cost	Coût
+Copy the file to the printer's USB stick. Sending over Wi-Fi isn't available for this printer.	Copie le fichier sur la clé USB de l'imprimante. L'envoi par Wi-Fi n'est pas disponible pour elle.
+has a large cross-section (	a une grande section (
+cm²): the peel force may be high. Consider tilting the model so its layers are smaller.	cm²) : la force de décollement peut être élevée. Incline le modèle pour réduire la surface des couches.
+Show it	Montrer
+has a closed cavity of	a une cavité fermée de
+cm² that no resin can flow into (cupping): it can suck on the film and fail the print. Turn the model so the cavity opens sideways, add a vent hole, or turn off hollowing and turn on "Fill closed cavities".	cm² où la résine ne peut pas entrer (cupping) : elle peut faire ventouse sur le film et rater l'impression. Tourne le modèle pour que la cavité s'ouvre sur le côté, ajoute un trou d'évent, ou désactive l'évidage et active « Remplir les cavités fermées ».
+Preview layers	Aperçu des couches
+Preparing the layer preview…	Préparation de l'aperçu des couches…
+Show layer	Afficher la couche
+Tip forward / back	Basculer avant / arrière
+Tip left / right	Basculer gauche / droite
+Spin on the plate	Pivoter sur le plateau
+overlaps {}	chevauche {}
+turned and moved	tourné et déplacé
+turned	tourné
+moved	déplacé
+Object	Objet
+Object to move	Objet à déplacer
+Moving	Déplacement de
+(changed)	(modifié)
+{}, degrees	{}, degrés
+{} degrees	{} degrés
+{}, angle	{}, angle
+Front to back position	Position avant-arrière
+{} millimetres from the front	{} millimètres depuis l'avant
+Front	Avant
+View	Vue
+Top	Dessus
+overlaps	chevauche
+by about	d'environ
+Left	Gauche
+Left to right position	Position gauche-droite
+{} millimetres from the left	{} millimètres depuis la gauche
+Right	Droite
+This file can’t be shown here (	Ce fichier ne peut pas être affiché ici (
+Applying…	Application…
+Laying it flat…	Mise à plat…
+· taller than the printer (	· plus haut que l'imprimante (
+Turning, moving and the face tools act on the selected object.	Rotation, déplacement et outils de face agissent sur l'objet choisi.
+Only the objects on this plate are shown; the other plates stay as they are.	Seuls les objets de ce plateau sont affichés ; les autres plateaux ne changent pas.
+Lay flat runs in the slicer and takes a second or two.	La mise à plat passe par le trancheur et prend une à deux secondes.
+Lay flat	Mettre à plat
+Pick a face…	Choisir une face…
+Reset this object	Réinitialiser cet objet
+Reset all	Tout réinitialiser
+Apply {} change{}	Appliquer {} changement{}
+Apply	Appliquer
+Orienting…	Orientation…
+Auto-orient all	Orienter tout automatiquement
+Auto-orient	Orientation auto
+Arranging…	Disposition…
+Auto-arrange all	Disposer tout automatiquement
+Auto-arrange	Disposition auto
+{} has no flat face to lie on.	{} n'a pas de face plate sur laquelle reposer.
+Discard the changes you have not applied?	Abandonner les changements non appliqués ?
+Rotate and move	Tourner et déplacer
+Turned to put the chosen face down. Press Apply to keep it.	Tourné pour poser la face choisie. Appuie sur Appliquer pour garder.
+IP address (the printer's screen shows it)	Adresse IP (affichée sur l'écran de l'imprimante)
+Serial number	Numéro de série
+Access code	Code d'accès
+(leave blank to keep the saved one)	(laisser vide pour garder celui enregistré)
+Monitor only (Developer Mode is off)	Surveillance seule (mode développeur désactivé)
+LAN Only mode is enough to watch the printer. To pause, cancel or send prints from here it also needs Developer Mode (both are in its settings; LAN Only mode takes it off Bambu Cloud until you turn it off again).	Le mode LAN suffit pour surveiller l'imprimante. Pour mettre en pause, annuler ou envoyer d'ici, il faut aussi le mode développeur (les deux sont dans ses réglages ; le mode LAN la déconnecte de Bambu Cloud tant qu'il est actif).
+Testing…	Test…
+Test connection	Tester la connexion
+Connection	Connexion
+Bambu Lab (LAN mode)	Bambu Lab (mode LAN)
+Host (e.g. http://printer.local:7125)	Adresse IP de l'imprimante (ex. http://192.168.1.50:7125)
+HTTP username	Utilisateur HTTP
+HTTP password	Mot de passe HTTP
+Clear saved credentials	Effacer les identifiants enregistrés
+Save	Enregistrer
+Saved printer	Imprimante enregistrée (IP / connexion)
+— choose a saved printer —	— choisir une imprimante enregistrée —
+Save current setup as printer…	Ajouter une imprimante (IP / connexion)…
+Connection (optional, for sending G-code directly to the printer)	Connexion (facultatif, pour envoyer le G-code directement à l'imprimante)
+API key (if required)	Clé API (si demandée)
+HTTP username (if behind basic auth)	Utilisateur HTTP (si authentification basique)
+HTTP password (if behind basic auth)	Mot de passe HTTP (si authentification basique)
+Manage saved printers (	Gérer les imprimantes enregistrées (
+Close	Fermer
+{} · Resin	{} · Résine
+Rename	Renommer
+Duplicate	Dupliquer
+Failed to update {}: {}	Échec de la mise à jour ({}) : {}
+— choose a {} —	— choisir un {} —
+Updating…	Mise à jour…
+Update "{}"	Mettre à jour « {} »
+Updated.	Mis à jour.
+Save as new profile…	Enregistrer comme nouveau profil…
+Save current settings as a {}…	Enregistrer les réglages actuels comme {}…
+Name (e.g. "PLA", "0.2mm Standard")	Nom (ex. « PLA », « 0.2mm Standard »)
+Save {}	Enregistrer le {}
+Manage {}s ({})	Gérer : {} ({})
+Uniform scaling	Échelle uniforme
+Apply scale	Appliquer l'échelle
+Start printing immediately	Lancer l'impression tout de suite
+(experimental: Bambu's plug-in starts it)	(expérimental : lancé par le module Bambu)
+Print from the AMS (its first slot)	Imprimer depuis l'AMS (premier emplacement)
+Sending and starting…	Envoi et lancement…
+Sending…	Envoi…
+Send to {}	Envoyer à {}
+This sends the file only: you start the print on	Envoie seulement le fichier : l'impression se lance sur
+Sent to {}. Start it from the printer's screen.	Envoyé à {}. Lance-le depuis l'écran de l'imprimante.
+Sent to {}.	Envoyé à {}.
+Single-user mode	Mode utilisateur unique
+Switch to multi-user…	Passer en multi-utilisateur…
+Add another user…	Ajouter un utilisateur…
+Log out	Se déconnecter
+Switch back to single-user…	Revenir en utilisateur unique…
+Load a sample model…	Charger un modèle d'exemple…
+No file of your own? Try one of these.	Pas de fichier ? Essaie l'un de ceux-ci.
+This deletes every account (usernames and passwords) and merges everyone’s printers and job history into one shared, login-free setup. Nothing is lost, but accounts and who-owned-what can’t be split apart again afterward.	Supprime tous les comptes (noms et mots de passe) et fusionne les imprimantes et l'historique de tous dans un espace commun sans connexion. Rien d'autre n'est perdu, mais on ne pourra plus séparer ce qui appartenait à qui.
+Merging…	Fusion…
+Yes, switch back to single-user	Oui, revenir en utilisateur unique
+This can’t be undone -- your existing printers and job history stay attached to this account.	Action irréversible : tes imprimantes et ton historique restent liés à ce compte.
+Switch to multi-user	Passer en multi-utilisateur
+Create user	Créer l'utilisateur
+Welcome to Trident Studio	Bienvenue dans Trident Studio
+How do you want to use this?	Comment veux-tu l'utiliser ?
+Just me (no login)	Juste moi (sans connexion)
+Multiple people (accounts)	Plusieurs personnes (comptes)
+You can switch between single- and multi-user later from the settings menu. Switching back to single-user merges everyone’s printers and job history into one shared, login-free setup — nothing is lost, but accounts can’t be split apart again afterward.	Tu pourras changer plus tard depuis le menu des réglages. Revenir en utilisateur unique fusionne les imprimantes et l'historique de tous dans un espace commun sans connexion : rien n'est perdu, mais les comptes ne pourront plus être séparés.
+Create the first account:	Créer le premier compte :
+Creating…	Création…
+Create account	Créer le compte
+Printer technology	Type d'imprimante
+Uploading and checking the mesh…	Envoi et vérification du maillage…
+Uploading…	Envoi…
+Ready to slice · {}	Prêt à trancher · {}
+Ready to slice	Prêt à trancher
+Upload failed — click to retry	Échec de l'envoi — clique pour réessayer
+Drop an STL/3MF/OBJ/STEP here	Dépose un STL/3MF/OBJ/STEP ici
+or click to choose a file	ou clique pour choisir un fichier
+Failed to render object thumbnails	Impossible de créer les miniatures
+Failed to load 3MF for preview	Impossible de charger le 3MF pour l'aperçu
+Failed to load DRC for preview	Impossible de charger le DRC pour l'aperçu
+Failed to load STL for preview	Impossible de charger le STL pour l'aperçu
+Upload a model to preview it here	Envoie un modèle pour le voir ici
+Rendering preview…	Calcul de l'aperçu…
+Scaling is available for STL models and the bundled samples. A 3MF or STEP file would lose its plates, colours or CAD data if converted, so scale it in your modelling tool.	La mise à l'échelle marche pour les STL et les exemples fournis. Un 3MF ou un STEP y perdrait ses plateaux, couleurs ou données CAO : change l'échelle dans ton logiciel de modélisation.
+Getting Bambu's plug-in…	Récupération du module Bambu…
+Asking Bambu's plug-in…	Interrogation du module Bambu…
+No printer selected	Aucune imprimante choisie
+Failed to delete job: {}	Impossible de supprimer la tâche : {}
+over the boundary of the heated bed	hors des limites du plateau chauffant
+Select a saved printer first	Choisis d'abord une imprimante enregistrée
+Failed to delete material profile: {}	Impossible de supprimer le profil de matériau : {}
+Select a material profile first	Choisis d'abord un profil de matériau
+Failed to duplicate material profile: {}	Impossible de dupliquer le profil de matériau : {}
+Could not orient the model: {}	Impossible d'orienter le modèle : {}
+Could not arrange the model: {}	Impossible de disposer le modèle : {}
+Could not turn the model: {}	Impossible de tourner le modèle : {}
+Could not turn the objects: {}	Impossible de tourner les objets : {}
+Failed to delete printer: {}	Impossible de supprimer l'imprimante : {}
+Failed to scale model: {}	Impossible de changer l'échelle : {}
+Failed to delete settings profile: {}	Impossible de supprimer le profil de réglages : {}
+Select a settings profile first	Choisis d'abord un profil de réglages
+Failed to duplicate settings profile: {}	Impossible de dupliquer le profil de réglages : {}
+Failed to start slicing job: {}	Impossible de lancer le tranchage : {}
+Failed to delete the material: {}	Impossible de supprimer le matériau : {}
+Bed shape	Forme du plateau
+Max height	Hauteur max
+Origin at the centre	Origine au centre
+Max acceleration	Accélération max
+Retraction	Rétraction
+Firmware retraction	Rétraction firmware
+the build plate	le plateau
+the start G-code	le G-code de début
+the end G-code	le G-code de fin
+looks the same	identique à l'œil
+very close	très proche
+only roughly	approximatif
+Printing	Impression en cours
+Paused	En pause
+Finished	Terminée
+Idle	Au repos
+Cancelled	Annulée
+Error	Erreur
+Klipper has shut down	Klipper s'est arrêté
+Starting up	Démarrage
+Offline	Hors ligne
+layer {} of {}	couche {} sur {}
+{} so far	{} écoulées
+about {} left	environ {} restantes
+My resins	Mes résines
+Light	Légers
+Medium	Moyens
+Heavy	Lourds
+Off: model sits on supports	Non : le modèle repose sur les supports
+Pad under the supports	Socle sous les supports
+Model sits on the pad	Le modèle repose sur le socle
+Exposure	Exposition
+Bottom exposure	Exposition des couches de base
+Bottom layers	Couches de base
+Transition layers	Couches de transition
+Lift distance	Distance de levée
+Lift speed	Vitesse de levée
+Bottle price	Prix de la bouteille
+Bottle size	Contenance de la bouteille
+printer's own	propre à l'imprimante
+Using your own values for {} mm layers.	Tes valeurs sont utilisées pour des couches de {} mm.
+{} mm layers	couches de {} mm
+No settings for the {} yet. Starting from {}'s values for this {} resin at {} mm: the bottom and transition layers are carried over. Exposure depends on your printer's light, so it is yours to fill in{}. Test it, then make your own resin based on this config to keep it for the {}.	Pas encore de réglages pour {}. Départ des valeurs de {} pour cette résine {} à {} mm : couches de base et de transition reprises. L'exposition dépend de la lumière de ton imprimante, à toi de la remplir{}. Teste, puis crée ta propre résine à partir de cette config pour la garder pour {}.
+for {} (the nearest to the layer height chosen)	pour {} (la plus proche de la hauteur choisie)
+They have no row for the {}, so the row for another {} printer is used.	Pas de ligne pour {} : celle d'une autre imprimante {} est utilisée.
+They have no row for the {}, so their general row is used.	Pas de ligne pour {} : leur ligne générale est utilisée.
+Using {}'s published settings {}.{}	Réglages publiés par {} utilisés {}.{}
+These numbers give pixels of {}, which no resin screen has: check them.	Ces valeurs donnent des pixels de {}, ce qu'aucun écran résine n'a : vérifie-les.
+These numbers give pixels of {}, which are not square: check the screen size and the pixel counts (a printer rejects a file that does not match its screen), or say the pixels are rectangular.	Ces valeurs donnent des pixels de {}, non carrés : vérifie la taille de l'écran et le nombre de pixels (une imprimante refuse un fichier qui ne correspond pas à son écran), ou indique des pixels rectangulaires.
+rectilinear	rectiligne
+alignedrectilinear	rectiligne aligné
+zigzag	zigzag
+crosszag	zigzag croisé
+lockedzag	zigzag verrouillé
+line	lignes
+grid	grille
+triangles	triangles
+tri-hexagon	tri-hexagone
+cubic	cubique
+adaptivecubic	cubique adaptatif
+quartercubic	quart cubique
+supportcubic	cubique de support
+lightning	éclair
+honeycomb	nid d'abeille
+3dhoneycomb	nid d'abeille 3D
+lateral-honeycomb	nid d'abeille latéral
+lateral-lattice	treillis latéral
+crosshatch	hachures croisées
+gyroid	gyroïde
+concentric	concentrique
+hilbertcurve	courbe de Hilbert
+archimedeanchords	spirale d'Archimède
+octagramspiral	spirale octogramme
+normal(auto)	normal (auto)
+tree(auto)	arborescent (auto)
+normal(manual)	normal (manuel)
+tree(manual)	arborescent (manuel)
+auto-fixed	réparé automatiquement
+flipped faces corrected	faces inversées corrigées
+Search …	Chercher…

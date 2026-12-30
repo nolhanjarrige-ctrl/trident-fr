@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+import sys,re,json
+if '--help-json' not in sys.argv: sys.exit(1)
+s=open('.amont/PrintConfig.cpp').read();out=[]
+S=r'((?:"(?:[^"\\]|\\.)*"\s*)+)'
+un=lambda x:''.join(re.findall(r'"((?:[^"\\]|\\.)*)"',x)).replace('\\"','"').replace('\\n','\n')
+ty={'coFloats':'floats','coBools':'bools','coInts':'ints','coPercents':'percents','coEnums':'enums','coStrings':'strings','coFloatOrPercent':'float_or_percent','coFloatsOrPercents':'floats_or_percents','coBool':'bool','coFloat':'float','coInt':'int','coPercent':'percent','coEnum':'enum','coString':'string'}
+for b in re.split(r'def = this->add\(',s)[1:]:
+    k=re.match(r'"(\w+)",\s*(\w+)',b)
+    if not k: continue
+    l=re.search(r'def->label = L\('+S,b);t=re.search(r'def->tooltip = L\('+S,b)
+    ev=re.findall(r'enum_values\.(?:push_back|emplace_back)\("([^"]*)"',b);el=re.findall(r'enum_labels\.(?:push_back|emplace_back)\(L\("([^"]*)"',b)
+    out.append(dict(key=k[1],type=ty.get(k[2],'string'),label=un(l[1]) if l else None,description=un(t[1]) if t else None,enum_values=ev or None,enum_labels=el if len(el)==len(ev) and el else None,default=(ev[0] if ev else (re.search(r'set_default_value\(new \w+(?:<\w+>)?\s*[({]\s*\{?\s*"?([^,)}"]*)',b) or [0,'0'])[1].replace('true','1').replace('false','0'))))
+for o in out:
+    m=re.match(r'\w+\((.*)',o['default']); o['default']=m[1] if m else o['default']
+print(json.dumps(out))

@@ -1,0 +1,5 @@
+node_modules/
+.amont/
+.construit/
+.test/
+dist/trident-fr.js

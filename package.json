@@ -1,0 +1,13 @@
+{
+  "name": "trident-fr",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Traduction française et réglages avancés façon OrcaSlicer pour Trident Studio",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "construire": "sh outils/construire.sh",
+    "test": "sh test/lancer.sh"
+  },
+  "devDependencies": { "playwright": "^1.66.1", "pofile": "^1.1.4", "typescript": "^5.9.3" }
+}
