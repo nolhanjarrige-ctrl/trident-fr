@@ -16,7 +16,7 @@ Ni les profils, ni les modèles, ni le moteur ne sont modifiés : seulement 3 fi
 Sur la machine où tourne le conteneur Docker de Trident :
 
 ```sh
-git clone <adresse du dépôt> /opt/trident-fr
+git clone https://github.com/nolhanjarrige-ctrl/trident-fr.git /opt/trident-fr
 sh /opt/trident-fr/dist/trident-fr.sh
 ```
 
